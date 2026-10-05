@@ -1,11 +1,13 @@
 name: graphql_generator3
-version: 3.2.2
+version: 3.2.3
 description: >-
   Generates graphql_schema3 types from annotated Dart classes at build time, for
   use with graphql_server3. A build-time dependency only.
-homepage: https://comapps.web.app/#graphql_generator3
+homepage: https://packages.comapps.be/#graphql_generator3
 repository: https://github.com/raphrmx/graphql_generator3
 issue_tracker: https://github.com/raphrmx/graphql_generator3/issues
+funding:
+  - https://www.paypal.com/donate/?hosted_button_id=ZN6D382YQAV5N
 
 topics:
   - graphql
