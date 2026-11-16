@@ -1,5 +1,18 @@
 # Change Log
 
+## 3.3.0
+
+### Changed
+
+- Builds on `build` 5, up from 4: `build` ^5.0.0, from ^4.0.11, and
+  `source_gen` ^4.3.1, from ^4.3.0, the first `source_gen` that accepts
+  `build` 5. It runs under `build_runner` 2.17.1 and later, and resolves only
+  beside other builders that also accept `build` 5.
+- Depends on `code_builder` ^4.13.0, from ^4.12.0, and `graphql_schema3`
+  ^3.3.0, from ^3.2.2.
+- Works on the package with `build_runner` ^2.17.1, `build_test` ^3.5.23 and
+  `test` ^1.33.0, up from ^2.16.1, ^3.5.20 and ^1.32.0.
+
 ## 3.2.3
 
 ### Changed
